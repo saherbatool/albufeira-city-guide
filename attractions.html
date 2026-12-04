@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attractions - Albufeira Travel Guide</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <p>Albufeira Travel Guide</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="attractions.html">Attractions</a>
+            <a href="favourites.html">Favourites</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Top Attractions in Albufeira</h1>
+        <input
+    type="text"
+    id="searchInput"
+    placeholder="Search attractions..."
+    aria-label="Search attractions"
+>
+<label for="categoryFilter">Filter by category:</label>
+
+<select id="categoryFilter">
+    <option value="all">All Attractions</option>
+    <option value="beach">Beaches</option>
+    <option value="culture">Culture</option>
+    <option value="entertainment">Entertainment</option>
+</select>
+        <p>
+            Discover the best places to visit in
+            Albufeira, Portugal.
+        </p>
+
+      <h2>Popular Attractions</h2>
+<div class="attractions-container">
+
+    <div class="attraction-card" data-category="beach">
+
+        <img
+            src="media/images/pescadores.png"
+        alt="Praia dos Pescadores beach in Albufeira"
+        class="attraction-image"
+    >
+
+    <h3>Praia dos Pescadores</h3>
+
+    <p>
+        Praia dos Pescadores is a beautiful sandy beach
+        located near Albufeira Old Town.
+        Visitors can enjoy swimming, relaxing and
+        beautiful sea views.
+    </p>
+
+    <p><strong>Category:</strong> Beach</p>
+
+    <p><strong>Location:</strong> Albufeira Old Town</p>
+
+    <button type="button">View Details</button>
+    <p class="extra-details" hidden>
+    Praia dos Pescadores is close to Albufeira Old Town.
+    Visitors can enjoy the sandy beach, nearby restaurants
+    and beautiful views of the Atlantic Ocean.
+</p>
+
+    <button type="button">❤️ Add to Favourites</button>
+
+</div> <!-- End of Albufeira Old Town card -->
+
+
+
+<div class="attraction-card" data-category="culture">
+
+
+    <img
+        src="media/images/old-town.png"
+        alt="Traditional streets and white buildings in Albufeira Old Town"
+        class="attraction-image"
+    >
+
+    <h3>Albufeira Old Town</h3>
+
+    <p>
+        Albufeira Old Town is a charming area with
+        traditional white buildings, narrow streets,
+        local shops and restaurants. Visitors can
+        explore the historic streets and enjoy
+        the lively atmosphere.
+    </p>
+
+    <p><strong>Category:</strong> Historic Area</p>
+
+    <p><strong>Location:</strong> Albufeira, Portugal</p>
+
+    <button type="button">View Details</button>
+    <p class="extra-details" hidden>
+    Albufeira Old Town is known for its traditional
+    Portuguese buildings, charming streets and
+    lively restaurants. Visitors can explore local
+    shops, enjoy traditional food and walk to
+    nearby beaches.
+</p>
+
+    <button type="button">❤️ Add to Favourites</button>
+
+</div> <!-- End of Albufeira Old Town card -->
+<!-- Third Attraction: Albufeira Marina -->
+
+<div class="attraction-card" data-category="entertainment">
+
+   <img
+        src="media/images/albufeira-marina.png"
+        alt="Boats and colourful buildings at Albufeira Marina"
+        class="attraction-image"
+    >
+
+    <h3>Albufeira Marina</h3>
+
+    <p>
+        Albufeira Marina is a beautiful harbour with
+        colourful buildings, boats, restaurants and shops.
+        Visitors can enjoy walking around the marina
+        and taking boat trips along the Algarve coast.
+    </p>
+
+    <p><strong>Category:</strong> Marina</p>
+
+    <p><strong>Location:</strong> Albufeira, Portugal</p>
+
+    <button type="button">View Details</button>
+    <p class="extra-details" hidden>
+    Albufeira Marina is a colourful harbour
+    where visitors can enjoy boat trips,
+    dolphin-watching excursions and beautiful
+    coastal views. There are also restaurants,
+    cafes and shops around the marina.
+</p>
+
+    <button type="button">❤️ Add to Favourites</button>
+
+</div>
+
+
+<!-- Fourth Attraction: Praia da Falésia -->
+
+<div class="attraction-card" data-category="beach">
+
+    <img
+        src="media/images/falesia-beach.png"
+        alt="Praia da Falésia beach in Albufeira"
+        class="attraction-image"
+    >
+
+    <h3>Praia da Falésia</h3>
+
+    <p>
+        Praia da Falésia is a beautiful beach in Albufeira,
+        famous for its golden sand, red cliffs and blue sea.
+        Visitors can enjoy swimming, relaxing and walking
+        along the beautiful coastline.
+    </p>
+
+    <p><strong>Category:</strong> Beach</p>
+
+    <p><strong>Location:</strong> Albufeira, Portugal</p>
+
+    <button type="button">View Details</button>
+
+    <p class="extra-details" hidden>
+    Praia da Falésia is famous for its beautiful
+    red cliffs, golden sand and clear blue water.
+    Visitors can enjoy swimming, sunbathing
+    and walking along the coastline.
+    It is a lovely place to relax and take photographs.
+</p>
+
+    <button type="button">❤️ Add to Favourites</button>
+
+</div>
+
+<!-- Fifth Attraction: Praia de São Rafael -->
+
+
+<div class="attraction-card" data-category="beach">
+
+   <img
+        src="media/images/sao-rafael.png"
+        alt="Praia de São Rafael beach in Albufeira"
+        class="attraction-image"
+    >
+
+    <h3>Praia de São Rafael</h3>
+
+    <p>
+        Praia de São Rafael is a beautiful beach
+        in Albufeira, famous for its golden sand,
+        clear blue water and amazing rock formations.
+        Visitors can enjoy swimming, relaxing
+        and taking beautiful photographs.
+    </p>
+
+    <p><strong>Category:</strong> Beach</p>
+
+    <p><strong>Location:</strong> Albufeira, Portugal</p>
+
+    <button type="button">View Details</button>
+
+    <p class="extra-details" hidden>
+    Praia de São Rafael is a beautiful beach
+    surrounded by golden cliffs and interesting
+    rock formations. Visitors can enjoy swimming
+    in the clear blue water, relaxing on the sand
+    and taking photographs of the coastline.
+</p>
+
+    <button type="button">❤️ Add to Favourites</button>
+
+</div>
+<!-- Sixth Attraction: Zoomarine Algarve -->
+
+<div class="attraction-card" data-category="entertainment">
+
+  <img
+        src="media/images/zoomarine.png"
+        alt="Zoomarine Algarve theme park"
+        class="attraction-image"
+    >
+
+    <h3>Zoomarine Algarve</h3>
+
+    <p>
+        Zoomarine Algarve is a popular family attraction
+        near Albufeira. Visitors can enjoy water slides,
+        swimming pools, animal presentations and
+        educational activities.
+    </p>
+
+    <p><strong>Category:</strong> Theme Park</p>
+
+    <p><strong>Location:</strong> Guia, Albufeira, Portugal</p>
+
+    <button type="button">View Details</button>
+  <p class="extra-details" hidden>
+    Zoomarine Algarve is a popular family theme park
+    located in Guia, near Albufeira. Visitors can enjoy
+    water slides, swimming pools, animal presentations
+    and educational activities. It is a great place
+    for families to spend an enjoyable day together.
+</p>
+
+  <button type="button">❤️ Add to Favourites</button>
+
+</div>
+
+
+
+
+
+
+</div> <!-- End of attractions-container -->
+
+
+  </main>
+
+    <footer>
+        <p>Albufeira Travel Guide</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
